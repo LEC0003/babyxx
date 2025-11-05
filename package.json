@@ -1,0 +1,12 @@
+{
+  "name": "babbex-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site for BABBEX: Real Estate, Fashion, Branding",
+  "scripts": {
+    "dev": "npx http-server -p 8080 --silent",
+    "preview": "npx http-server -p 8080 --silent"
+  }
+}
+
+

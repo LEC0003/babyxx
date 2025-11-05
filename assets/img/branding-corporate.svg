@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fff7"/>
+      <stop offset="100%" stop-color="#fff0f5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <g fill="#0a1f44" opacity="0.35">
+    <rect x="80" y="220" width="120" height="60" rx="10"/>
+    <circle cx="260" cy="140" r="44"/>
+    <rect x="340" y="90" width="200" height="140" rx="18"/>
+  </g>
+  <text x="24" y="330" font-family="Outfit, Arial" font-size="18" fill="#18335e">Corporate Gifts • Mugs • Bottles</text>
+</svg>
+
+
